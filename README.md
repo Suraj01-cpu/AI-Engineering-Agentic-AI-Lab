@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Requirements
 
 - Python 3.12
@@ -52,3 +53,7 @@ Scripts with a `chat_loop` / `chat` REPL read from stdin — type `q` to exit.
 - `chat_bot.py` and `rag.py` read the env var as `GROQ_APIT_KEY` (note the typo), which does not
   match `GROQ_API_KEY` in `.env`. Either fix the variable name in the code or define both.
 - `chroma/` and `.env` are gitignored — the vector store rebuilds itself on the next `rag.py` run.
+=======
+# AI Engineering & Agentic AI Lab
+A hands-on Generative AI and Agentic AI project built with Python, LangChain, LangGraph, and Groq. Covers AI chatbots, embeddings, semantic search, RAG, AI agents, multi-agent systems, and intelligent workflows.
+>>>>>>> 73d374b915328a20dd5f6c8def7a2c243372fffb
