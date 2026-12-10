@@ -1,4 +1,7 @@
+﻿.venv/
+venv/
 .env
-/chroma/
-/.vscode/
-
+__pycache__/
+*.pyc
+*.pyo
+tempCodeRunnerFile.py
